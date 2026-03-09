@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Brother</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#ffd6e0;
+padding:30px;
+}
+
+.page{
+display:none;
+}
+
+button{
+padding:12px 20px;
+font-size:16px;
+margin-top:20px;
+background:#ff4d6d;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+img{
+width:220px;
+margin:10px;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div class="page" id="page1" style="display:block">
+<h1>🎂 Happy Birthday Brother 🎂</h1>
+<p>This small website is a surprise for you.</p>
+
+<button onclick="nextPage(2)">OK</button>
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="page2">
+<h2>💌 Wish 1</h2>
+<p>Thank you for always supporting me.</p>
+
+<button onclick="nextPage(3)">OK</button>
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="page3">
+<h2>💌 Wish 2</h2>
+<p>You annoy me sometimes but life would be boring without you 😂</p>
+
+<button onclick="nextPage(4)">OK</button>
+</div>
+
+<!-- PAGE 4 PHOTOS -->
+
+<div class="page" id="page4">
+<h2>📸 Our Memories</h2>
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+<br>
+
+<button onclick="nextPage(5)">OK</button>
+</div>
+
+<!-- PAGE 5 SONG -->
+
+<div class="page" id="page5">
+<h2>🎵 Birthday Song</h2>
+
+<audio id="song">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playSong()">Play Song</button>
+
+<br><br>
+
+<button onclick="nextPage(6)">OK</button>
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page" id="page6">
+<h2>🔐 Secret Message</h2>
+<p>You are actually the coolest brother 😎</p>
+
+<button onclick="nextPage(7)">OK</button>
+</div>
+
+<!-- PAGE 7 FINAL -->
+
+<div class="page" id="page7">
+<h1>🎁 Final Surprise</h1>
+
+<p>Happy Birthday to the best brother ever!</p>
+<p>Your real gift is having the best sister in the world 😌</p>
+
+</div>
+
+<script>
+
+function nextPage(pageNumber){
+
+var pages=document.getElementsByClassName("page");
+
+for(var i=0;i<pages.length;i++){
+pages[i].style.display="none";
+}
+
+document.getElementById("page"+pageNumber).style.display="block";
+
+}
+
+function playSong(){
+document.getElementById("song").play();
+}
+
+</script>
+
+</body>
+</html>
